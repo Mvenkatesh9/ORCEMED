@@ -1,0 +1,10 @@
+        <!--FOOTER-->
+        <footer class="l-footer l-footer-1 t-footer-1">
+          <div class="group pt-10 pb-10 ph">
+            <div class="copyright">
+              
+              <a href="https://www.cliniv.in/">ClinIV</a>
+            </div>
+            <!-- <div class="version pull-right">v 1.0</div> -->
+          </div>
+        </footer>

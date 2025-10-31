@@ -1,0 +1,75 @@
+
+<%@taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
+<!-- Page Summary Widget-->
+<c:if test="${not empty  deviceMsg}">
+	<div class="notificationmsg">${deviceMsg}</div>
+</c:if>
+<div class="l-page-header">
+	<h2 class="l-page-title">
+		<span>Source Documents - ${patientId}</span>
+	</h2>
+	<!--BREADCRUMB-->
+	<ul class="breadcrumb t-breadcrumb-page">
+		<li><a href="javascript:void(0)">Home</a></li>
+		<li class="active">Source Documents</li>
+	</ul>
+</div>
+<div class="l-box no-border">
+	<div class="l-box l-spaced-bottom">
+
+		<div id="tables" class="resp-tabs-skin-1">
+			<ul class="resp-tabs-list">
+				<li id="nlist">Source Documents</li>
+			</ul>
+
+			<div class="resp-tabs-container">
+				<!-- Default Table-->
+				<div>
+					<div class="l-row l-spaced-bottom">
+						<div class="l-box">
+							<div class="l-box-header">
+								<h2 class="l-box-title">
+									<span>Source Documents</span> Table
+								</h2>
+							</div>
+							<div class="l-box-body">
+								<table id="dataTableId" cellspacing="0" width="100%"
+									class="display">
+									<thead>
+										<tr>
+											<th>Document Title</th>
+											<th>Category</th>
+											<th>File Type</th>
+											<th>View Document</th>
+
+										</tr>
+									</thead>
+									<tbody>
+										<c:forEach var="dataList" items="${dataList}">
+											<tr>
+												<td>${dataList.title}</td>
+												<td>${dataList.category}</td>
+												<td>${dataList.fileType}</td>
+												<td><a href="${dataList.fileUrl }" target="_blank">
+														OPEN </a></td>
+										</c:forEach>
+									</tbody>
+								</table>
+							</div>
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<script>
+	$('#id').on('click', function() {
+		$('#image').trigger('click');
+
+	});
+</script>
+
+
+
